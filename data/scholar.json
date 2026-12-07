@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-06T18:01:32.022619+00:00",
+  "updated_at": "2026-12-07T23:03:41.429816+00:00",
   "author_id": "IRyoBd8AAAAJ",
   "metrics": {
-    "citations": 60,
+    "citations": 61,
     "h_index": 5,
     "i10_index": 2
   },
@@ -31,7 +31,7 @@
       "publication": "arXiv preprint arXiv:2608.05377, 2026",
       "year": "2026",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IRyoBd8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IRyoBd8AAAAJ:ufrVoPGSRksC",
-      "citations": 1,
+      "citations": 2,
       "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7303672304638422965"
     },
     {
@@ -40,8 +40,8 @@
       "publication": "arXiv:2607.03892, 2026",
       "year": "2026",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IRyoBd8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IRyoBd8AAAAJ:eQOLeE2rZwMC",
-      "citations": null,
-      "citations_link": ""
+      "citations": 1,
+      "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9116002647226258157"
     },
     {
       "title": "Measurement of dijet transverse momentum imbalance and azimuthal acoplanarity in + collisions at GeV with the sPHENIX detector",
@@ -103,7 +103,7 @@
       "publication": "Sustainable Machine Intelligence Journal 9, 1-13, 2024",
       "year": "2024",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IRyoBd8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IRyoBd8AAAAJ:2osOgNQ5qMEC",
-      "citations": 15,
+      "citations": 14,
       "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4728867795124684474"
     },
     {
