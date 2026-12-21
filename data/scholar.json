@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T15:20:19.882553+00:00",
+  "updated_at": "2026-12-21T19:15:06.638454+00:00",
   "author_id": "IRyoBd8AAAAJ",
   "metrics": {
-    "citations": 62,
+    "citations": 63,
     "h_index": 5,
-    "i10_index": 2
+    "i10_index": 4
   },
   "articles": [
     {
@@ -76,7 +76,7 @@
       "publication": "Journal of High Energy Physics 2025 (8), 1-23, 2025",
       "year": "2025",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IRyoBd8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IRyoBd8AAAAJ:Y0pCki6q_DkC",
-      "citations": 9,
+      "citations": 10,
       "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6399923265115908697"
     },
     {
@@ -85,7 +85,7 @@
       "publication": "Physical Review C 112 (2), 024908, 2025",
       "year": "2025",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IRyoBd8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IRyoBd8AAAAJ:zYLM7Y9cAGgC",
-      "citations": 9,
+      "citations": 10,
       "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16345362906624681356"
     },
     {
@@ -103,7 +103,7 @@
       "publication": "Sustainable Machine Intelligence Journal 9, 1-13, 2024",
       "year": "2024",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IRyoBd8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=IRyoBd8AAAAJ:2osOgNQ5qMEC",
-      "citations": 15,
+      "citations": 14,
       "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4728867795124684474"
     },
     {
